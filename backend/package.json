@@ -1,0 +1,12 @@
+{
+  "name": "uh-sugar-land-student-center-backend",
+  "version": "1.0.0",
+  "description": "Backend server for UH Sugar Land Student Center web project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  }
+}
